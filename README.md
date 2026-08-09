@@ -26,6 +26,18 @@ API RESTful desenvolvida para gerenciamento de tarefas. O sistema conta com regr
 
 ---
 
+## 🗄️ Endpoints Principais
+
+| Método | Endpoint | Descrição |
+| :--- | :--- | :--- |
+| **GET** | `/api/tasks` | Lista todas as tarefas cadastradas |
+| **GET** | `/api/tasks/{id}` | Busca uma tarefa específica pelo ID |
+| **POST** | `/api/tasks` | Cria uma nova tarefa (com validação de duplicidade) |
+| **PUT** | `/api/tasks/{id}` | Atualiza uma tarefa existente |
+| **DELETE** | `/api/tasks/{id}` | Remove uma tarefa pelo ID |
+
+---
+
 ## ⚙️ Como Executar o Projeto
 
 ### Pré-requisitos
@@ -37,3 +49,21 @@ API RESTful desenvolvida para gerenciamento de tarefas. O sistema conta com regr
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/CamilaMarques/taskify-api.git](https://github.com/CamilaMarques/taskify-api.git)
+
+2. Aguarde o Maven baixar todas as dependências do pom.xml.
+3. Execute a classe principal TaskifyApiApplication.java.
+4. A API estará rodando em: http://localhost:8080
+
+---
+
+## 📖 Documentação (Swagger UI)
+
+Com a aplicação rodando, você pode testar todos os endpoints diretamente pela interface gráfica do Swagger acessando no navegador:
+
+http://localhost:8080/swagger-ui/index.html
+
+---
+
+## 👨‍💻 Desenvolvido por
+
+Camila Marques / https://github.com/CamilaMarques
