@@ -36,4 +36,4 @@ API RESTful desenvolvida para gerenciamento de tarefas. O sistema conta com regr
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/taskify-api.git](https://github.com/SEU-USUARIO/taskify-api.git)
+   git clone [https://github.com/CamilaMarques/taskify-api.git](https://github.com/CamilaMarques/taskify-api.git)
